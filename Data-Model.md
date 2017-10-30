@@ -67,15 +67,17 @@ This is ...
 
 This is ...
 
-### LocalAuthority
-
-This is ...
-
 ### Professional
 
 This is ...
 
+### Authority
 
+This is an object that represents any authority with a role in an individual's civic life - For example: Police, DWP, School, Education Authority, Council Housing Authority, Social Welfare Team, etc. etc. We probably need to refine this with some types/subtypes or hierarchy.
+
+### LocalAuthority
+
+This is a specific type of Authority used for Geographic ownership of data rather than functional relationship to Individual (eg. all addresses exist within a LocalAuthority)
 
 
 
