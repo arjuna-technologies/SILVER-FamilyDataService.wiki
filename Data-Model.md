@@ -5,7 +5,7 @@ The data model is being developed in the neo4j database server:
 
 ## Mappings
 
-Here are some notes on how we map actual data to our abstracted API constructs.
+Here are some notes on how we map actual data to our abstracted API constructs, as a precursor to actual API spec/documentation.
 
 ### Individual
 
