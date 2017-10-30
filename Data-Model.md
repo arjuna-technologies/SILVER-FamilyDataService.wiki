@@ -25,7 +25,7 @@ This is ...
 
 ### Address
 
-This is ....
+This is an address, which could be a place an Individual currently (or has previously lived), or the location for an Encounter or Incident, or a council house about which a Housing record exists. 
 
 ### Relationship
 
