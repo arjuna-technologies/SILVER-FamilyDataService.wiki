@@ -3,6 +3,13 @@
 The data model is being developed in the neo4j database server:
 * To view, go to http://hackday.silver.arjuna.com:7474/browser/, and enter `MATCH (n) RETURN n` as a query then view the graph.
 
+## Structural and Naming Conventions
+
+* Node types are named in the singular, in camel case - Action, Decision, LocalAuthority.
+* Fieldnames are named in lower case
+* Relationships are lowercase with underscores, named directionally as a progressive ("ing") verb so as not to imply whether past or present (the dates should be specified on the object)
+* Dates are generally stored as a property of the node - Benefit for example, rather than the relationship. The exception to this is where the node with which there is a relationship has only one instance - e.g. an address. In this case the date goes on the relationshp.
+
 ## Mappings
 
 Here are some notes on how we map actual data to our abstracted API constructs, as a precursor to actual API spec/documentation.
@@ -37,7 +44,7 @@ This is ....
 
 ### Message
 
-This is ...
+This is any kind of communication sent by a Professional to an Individual. Typically this might be a letter.
 
 ### Note
 
@@ -45,7 +52,7 @@ This is ....
 
 ### Benefit
 
-This is ...
+This is a representation of a specific record of an Individual receiving a benefit. It will always have a start date. If current, there will be no end date. If in the past, end date will be set. Type will be one of `Jobseeker's Allowance`, `Child Benefit`, `Universal Credit`, `Income Support`, `Carer's Allowance`, `Employment and Support Allowance`, `Incapacity Benefit`, `Severe Disablement Allowance`, `...` (do we need to enumerate [more here](https://www.gov.uk/browse/benefits/entitlement)?)
 
 ### Allegation
 
