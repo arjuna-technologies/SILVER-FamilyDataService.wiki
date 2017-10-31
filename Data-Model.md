@@ -21,6 +21,7 @@ This is the construct we use to refer to a member of the public, a family member
 Fields (required):
 * name - The full name of the individual
 * dob - the date of birth in DD/MM/YYYY format
+
 Fields (optional):
 * dod - if deceased, the date of death in DD/MM/YYYY format
 
