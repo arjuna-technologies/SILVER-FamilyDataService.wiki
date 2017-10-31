@@ -106,6 +106,9 @@ This is a specific type of `Authority` used for geographic ownership of data rat
 * `provides_services_within` - An `Authority` has this relationship to the geographical `LocalAuthority` it operates within
 * `receiving_benefit` - A relationship between an `Individual` and a record of a `Benefit` they receive/used to receive.
 * `sent_by` - A relationship between a `Message` and the `Professional` who sent it.
+* `married_to` - A relationship between two `Individual`s by marriage - currently or in the past.
+* `civil_partnered_to` - A relationship between two `Individual`s by civil partnership - currently or in the past.
+* `in_a_relationship_with` - A relationship between two `Individual`s that is not necessarily formally recognised by marriage or civil partnership, now or in the past. This would also include affairs or brief/sporadic relationships.
 
 
 
