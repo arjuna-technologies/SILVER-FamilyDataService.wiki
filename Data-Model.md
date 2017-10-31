@@ -16,7 +16,13 @@ Here are some notes on how we map actual data to our abstracted API constructs, 
 
 ### Individual
 
-This is the construct we use to refer to a member of the public, a family member, patient, victim, benefit recipient, suspect, resident, parent, child, or relative. We do NOT store professionals, professional carers, police officers, council workers, social workers, GPs, medics etc as Individuals.
+This is the construct we use to refer to a member of the public, a family member, patient, victim, benefit recipient, suspect, resident, parent, child, or relative. We do NOT store professionals, professional carers, police officers, council workers, social workers, GPs, medics etc as Individuals. 
+
+Fields (required):
+* name - The full name of the individual
+* dob - the date of birth in DD/MM/YYYY format
+Fields (optional):
+* dod - if deceased, the date of death in DD/MM/YYYY format
 
 ### Action
 
