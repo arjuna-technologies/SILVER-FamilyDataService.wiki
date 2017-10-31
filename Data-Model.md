@@ -72,7 +72,7 @@ This is ...
 
 ### ID
 
-This is ...
+This is any unique identifier for an Individual, which uniquely identifies them. It exists separately from the individual to account for the fact that records may not always perfectly match up with reality. Valid types are `NHS Number`, `National Insurance Number`, `...` (Add others here!)
 
 ### Professional
 
