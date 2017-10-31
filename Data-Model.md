@@ -10,7 +10,7 @@ The data model is being developed in the neo4j database server:
 * Relationships are lowercase with underscores, named directionally as a progressive ("ing") verb so as not to imply whether past or present (the dates should be specified on the object)
 * Dates are generally stored as a property of the node - Benefit for example, rather than the relationship. The exception to this is where the node with which there is a relationship has only one instance - e.g. an address. In this case the date goes on the relationshp.
 
-## Mappings
+## Conceptual Data Model
 
 Here are some notes on how we map actual data to our abstracted API constructs, as a precursor to actual API spec/documentation.
 
@@ -92,6 +92,20 @@ This is an object that represents any authority with a role in an individual's c
 ### LocalAuthority
 
 This is a specific type of `Authority` used for geographic ownership of data rather than functional relationship to Individual (eg. all addresses exist within a `LocalAuthority`)
+
+## Relationships
+
+* `acts_on_behalf_of` - A `Professional` has this relationship to the `Authority` they act for.
+* `diagnosed`- the relationship between an `Individual` and an `Outcome` (which can be diagnosis, test result etc). We can probably find a better name for this.
+* `has_biological_father` - A parental relationship between an `Individual`s and their mother that is a direct child-parent blood relationship
+* `has_biological_mother` - A parental relationship between an `Individual`s and their mother that is a direct child-parent blood relationship
+* `has_non_biological_parent` - A parental relationship between two `Individual`s that is not a direct parent-child blood relationship. Includes adoption, step parents, foster parents, guardians, registered individual with parental responsibility etc.
+* `involved_in` - An `Individual`'s relationship to an `Action`.
+* `located_within` - An `Address`'s relationship to a `LocalAuthority`.
+* `notified` - An `Individual`'s relationship to a `Message` directed at them (does not imply receipt).
+* `provides_services_within` - An `Authority` has this relationship to the geographical `LocalAuthority` it operates within
+* `receiving_benefit` - A relationship between an `Individual` and a record of a `Benefit` they receive/used to receive.
+* `sent_by` - A relationship between a `Message` and the `Professional` who sent it.
 
 
 
