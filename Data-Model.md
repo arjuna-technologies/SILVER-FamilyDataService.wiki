@@ -51,11 +51,17 @@ Fields (optional):
 
 ### Decision
 
-This is ...
+This is a representation of a decision affecting an `Individual`, issued by a `Professional` or `Authority`. This could be a conviction, court decision, release from custody, medical referral, etc. To be defined in more detail. Should have a `date` and `type`.
 
 ### Address
 
 This is an address, which could be a place an `Individual` currently (or has previously lived), or the location for an `Encounter` or `Incident`, or a council house about which a `Housing` record exists. 
+
+Fields (required):
+* `address` - The full address, excluding town and postcode
+* `town` - the post town
+* `postcode` - the postcode
+* `uprn` - The Unique Property Reference Number (UPRN)
 
 ### Relationship
 
@@ -70,7 +76,7 @@ Fields (optional):
 
 ### Encounter
 
-This is ....
+This is to keep track of meetings between `Individual`s and `Professional`s (e.g. social worker home visit, interview at police station, visit to GP, ...). To be defined.
 
 ### Message
 
@@ -78,7 +84,7 @@ This is any kind of communication sent by a `Professional` to an `Individual`. T
 
 ### Note
 
-This is ....
+This is to keep track of notes made by professionals about an `Individual`. e.g. a social worker's notes. To be defined.
 
 ### Benefit
 
@@ -86,19 +92,19 @@ This is a representation of a specific record of an Individual receiving a benef
 
 ### Allegation
 
-This is ....
+This is to keep track of allegations made against an `Individual`. To be defined.
 
 ### Concern
 
-This is ...
+This is to incorporate both records of `Individual` victims of crime, but also matters of concern about an `Individual`, for example a missing children report or a child safeguarding concern.
 
 ### Housing
 
-This is ...
+This is to keep track of a council housing or right to buy record. It relates to both an `Individual` and an `Address`. To be defined.
 
 ### Incident
 
-This is ... 
+This is a record of a specific incident such as a reported crime, d.v. etc. Typically this will relate to an `Address` but also to an `Allegation` against one or more `Individual`s. To be defined. 
 
 ### ID
 
