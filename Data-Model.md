@@ -5,10 +5,10 @@ The data model is being developed in the neo4j database server:
 
 ## Structural and Naming Conventions
 
-* Node types are named in the singular, in camel case - Action, Decision, LocalAuthority.
+* Node types are named in the singular, in camel case - `Action`, `Decision`, `LocalAuthority`.
 * Fieldnames are named in lower case
 * Relationships are lowercase with underscores, named directionally as a progressive ("ing") verb so as not to imply whether past or present (the dates should be specified on the object)
-* Dates are generally stored as a property of the node - Benefit for example, rather than the relationship. The exception to this is where the node with which there is a relationship has only one instance - e.g. an address. In this case the date goes on the relationshp.
+* Dates are generally stored as a property of the node - `Benefit` for example, rather than the relationship. The exception to this is where the node with which there is a relationship has only one instance - e.g. an `Address`. In this case the date goes on the relationship.
 
 ## Conceptual Data Model
 
@@ -52,7 +52,7 @@ Fields (required):
 * `start_date` - the date the relationship started in DD/MM/YYYY format (or maybe this is too specific?)
 
 Fields (optional):
-* `end_data` - the date the relationship ended in DD/MM/YYYY format (or maybe this is too specific?)
+* `end_date` - the date the relationship ended in DD/MM/YYYY format (or maybe this is too specific?)
 
 ### Encounter
 
