@@ -31,9 +31,23 @@ Fields (optional):
 
 This is used to store a dated occurrence relating to an Individual. This includes admission or discharge from hospital, arrest or release from custody, serving of a court order, issuing of a prescription, and other occurrences (to be added here).
 
+Fields (required):
+* `type` - The type of action - `Arrest`,`HospitalAdmission`,`Prescription`,`...`The full name of the individual
+* `date` - the date of the action in DD/MM/YYYY format
+* `category` - the category of this type of action - e.g. what offence arrested for.
+* `subtype` - the sub type, e.g. charged/summons/TIC etc
+
 ### Outcome
 
 This is used to store anything that could be considered a result or determination of an examination, test or trial. This includes a medical diagnosis, a test result. It is different from an `Action` because it is about the actual data/details of what has been uncovered or determined about the `Individual` rather than events that happen to them through their interactions with the state systems.
+
+Fields (required):
+* `description` - A description of the outcome
+* `date` - the date of the outcome in DD/MM/YYYY format
+* `type` - the type of outcome (we need to enumerate these): `GP Test`,`...`
+
+Fields (optional):
+* `snomed` - the [SNOMED](https://en.wikipedia.org/wiki/SNOMED_CT) medical code for the diagnosis.
 
 ### Decision
 
