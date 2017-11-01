@@ -109,15 +109,12 @@ This is a specific type of `Authority` used for geographic ownership of data rat
 * `has_biological_father` - A parental relationship between an `Individual`s and their mother that is a direct child-parent blood relationship
 * `has_biological_mother` - A parental relationship between an `Individual`s and their mother that is a direct child-parent blood relationship
 * `has_non_biological_parent` - A parental relationship between two `Individual`s that is not a direct parent-child blood relationship. Includes adoption, step parents, foster parents, guardians, registered individual with parental responsibility etc.
-* `involved_in` - An `Individual`'s relationship to an `Action`.
+* `involved_in_action` - An `Individual`'s relationship to an `Action`.
 * `located_within` - An `Address`'s relationship to a `LocalAuthority`.
 * `notified` - An `Individual`'s relationship to a `Message` directed at them (does not imply receipt).
 * `provides_services_within` - An `Authority` has this relationship to the geographical `LocalAuthority` it operates within
 * `receiving_benefit` - A relationship between an `Individual` and a record of a `Benefit` they receive/used to receive.
 * `sent_by` - A relationship between a `Message` and the `Professional` who sent it.
-* `married_to` - A relationship between two `Individual`s by marriage - currently or in the past.
-* `civil_partnered_to` - A relationship between two `Individual`s by civil partnership - currently or in the past.
-* `in_a_relationship_with` - A relationship between two `Individual`s that is not necessarily formally recognised by marriage or civil partnership, now or in the past. This would also include affairs or brief/sporadic relationships.
-
+* `involved_in_relationship` - A relationship between an `Individual` and a `Relationship` with one or more other `Individual`s. 
 
 
