@@ -21,6 +21,8 @@ This is the construct we use to refer to a member of the public, a family member
 Fields (required):
 * `name` - The full name of the individual
 * `dob` - the date of birth in DD/MM/YYYY format
+* `birth_gender` - the birth gender of the individual
+* `assigned_gender` - the current legal gender of the individual, typically the same as `birth_gender`.
 
 Fields (optional):
 * `dod` - if deceased, the date of death in DD/MM/YYYY format
@@ -43,7 +45,14 @@ This is an address, which could be a place an `Individual` currently (or has pre
 
 ### Relationship
 
-This is ...
+This is an object that represents a personal relationship or involvement between two `Individual`s. It will always have a start date, and if in the past, may have an end date. Typically this would be used to encode the relationship with a new partner of a child's parent, or an ex that is involved in the home situation, also boyfriends/girlfriends/etc of family members. There is no requirement for shared parentage or marriage or civil partnership for a relationship to exist.
+
+Fields (required):
+* `type` - The type of relationship. We need to determine possible values for this - `partner`,`spouse`,`affair`,`boyfriend-or-girlfriend`, `marriage`,`civil-partnership` perhaps
+* `start_date` - the date the relationship started in DD/MM/YYYY format (or maybe this is too specific?)
+
+Fields (optional):
+* `end_data` - the date the relationship ended in DD/MM/YYYY format (or maybe this is too specific?)
 
 ### Encounter
 
