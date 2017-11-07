@@ -10,9 +10,9 @@ The data model is being developed in the neo4j database server:
 * Relationships are lowercase with underscores, named directionally as a progressive ("ing") verb so as not to imply whether past or present (the dates should be specified on the object)
 * Dates are generally stored as a property of the node - `Benefit` for example, rather than the relationship. The exception to this is where the node with which there is a relationship has only one instance - e.g. an `Address`. In this case the date goes on the relationship.
 
-## Conceptual Data Model
+## Standardised Data Model
 
-Here are some notes on how we map actual data to our abstracted API constructs, as a precursor to actual API spec/documentation.
+Here are some notes on how we map actual data to our abstracted API constructs, which will evolve towards actual API spec/documentation.
 
 ### Individual
 
